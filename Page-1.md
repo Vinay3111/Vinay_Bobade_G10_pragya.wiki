@@ -78,14 +78,6 @@ Welcome to the Vinay_Bobade_Gx_pragya wiki!
 - Marathi  
 - Hindi  
 
----
-
-## 📊 GitHub Stats (optional)  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vinay3111&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vinay3111&theme=tokyonight" />
-</p>
 
 ---
 
