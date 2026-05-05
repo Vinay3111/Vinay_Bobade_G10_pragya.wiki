@@ -1,10 +1,5 @@
 ## Internship Task Plan  
 
-![Status](https://img.shields.io/badge/Status-In%20Progress-blue)  
-![Tools](https://img.shields.io/badge/Tools-Excel%20%7C%20AI-green)  
-![Focus](https://img.shields.io/badge/Focus-E--Commerce%20Analysis-orange)  
-![Level](https://img.shields.io/badge/Role-Intern-lightgrey)  
-
 ---
 
 ### 🔍 1. Website Identification & Initial Analysis  
