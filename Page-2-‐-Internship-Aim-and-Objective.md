@@ -1,10 +1,5 @@
 ## 📅 10-Day Internship Plan (Tabular)
 
-![Duration](https://img.shields.io/badge/Duration-10%20Days-blue)  
-![Tools](https://img.shields.io/badge/Tools-Excel%20%7C%20AI-green)  
-![Focus](https://img.shields.io/badge/Focus-E--Commerce%20Analysis-orange)  
-![Role](https://img.shields.io/badge/Role-Intern-lightgrey)  
-
 ---
 
 | Day | Task | Description | Output |
