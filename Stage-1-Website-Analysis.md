@@ -1,9 +1,5 @@
 # Stage 1 – Manual Website Analysis
 
-## Attached Files
-- `stage1_manual_website_analysis.xlsx`
-- `stage1_manual_website_analysis.md`
-
 ---
 
 ## Objective
