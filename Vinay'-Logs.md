@@ -1,25 +1,41 @@
-## 2:20 PM – Website Analysis (Stage 1 Update)
+# Recent Activity
 
-### Work Done
-- Analysed competitor websites
-- Compared design, navigation, pricing, speed, checkout, and customization
-- Added comments and justifications in the Excel sheet
-- Cleaned and organized the analysis file
+## 07-05-2026 | 4:20 PM
 
-### Websites Covered
-- EyeXcite
-- Calligaffair
-- Khushkhati
-- Rooh Calligraphy
-- Zain Art
-- Ozee Art
-- Art by Yusuf
-- Etsy
-- Redbubble
-- Society6
+### Activity: Website Analysis Stage 1 Update  
+**Details:** Continued manual analysis of competitor websites and updated the Excel sheet with ratings, comments, and observations.
 
-### Key Learning
-Good design, easy navigation, and strong customization help websites stand out.
+---
 
-### Status
-Stage 1 analysis is currently in progress with further updates and improvements ongoing.
+## 07-05-2026 | 3:40 PM
+
+### Activity: Excel Sheet Improvement  
+**Details:** Added comments and justifications for ratings like Good, Moderate, and Bad in the analysis sheet and organized the data properly.
+
+---
+
+## 07-05-2026 | 3:00 PM
+
+### Activity: Competitor Website Analysis  
+**Details:** Analysed websites based on design, navigation, product display, pricing, speed, checkout process, customization, and USP.
+
+---
+
+## 07-05-2026 | 2:20 PM
+
+### Activity: Stage 1 Analysis Work  
+**Details:** Started updating and refining the first stage of manual website analysis with cleaner structure and better observations.
+
+---
+
+## 07-05-2026 | 1:45 PM
+
+### Activity: Documentation Work  
+**Details:** Created markdown documentation and wiki-style logs for internship work tracking.
+
+---
+
+## 07-05-2026 | 1:10 PM
+
+### Activity: GitHub & Wiki Setup  
+**Details:** Worked on GitHub repository setup and organized internship files for documentation.
