@@ -1,36 +1,69 @@
-[[text](url)](https://docs.google.com/spreadsheets/d/1zYPUpUhGWdhaAE6NjnKI76i9jRpZHpCXbGP_6gLjeik/edit?usp=sharing)# Stage 1 – Manual Website Analysis
+# 🌐 Stage 1 – Manual Website Analysis
+
+## 📌 Objective
+The goal of this stage was to manually analyse competitor websites based on important user experience and business factors such as:
+
+- Website Design  
+- Navigation Experience  
+- Product Display  
+- Pricing Clarity  
+- Website Speed  
+- Checkout Process  
+- Customization Options  
+- Website Performance & Identity
 
 ---
 
-## Objective
-To manually analyse competitor websites based on design, navigation, product display, pricing, speed, checkout process, customization, and USP.
+# 🔍 Analysed Websites
+
+### ✦ EyeXcite Website  
+Strong product presentation with good customization options, though navigation and checkout experience can improve.
+
+### ✦ Calligaffair Website  
+Clean visual design and attractive product display with moderate pricing clarity.
+
+### ✦ Khushkhati Website  
+Simple overall experience with moderate performance across most categories and a unique brand identity.
+
+### ✦ Rooh Calligraphy Website  
+Balanced and polished website with smooth navigation and strong customization support.
+
+### ✦ Zain Art Website  
+Professional design, fast performance, and an efficient checkout experience.
+
+### ✦ Ozee Art Website  
+Modern interface with strong product showcasing and good overall usability.
+
+### ✦ Art by Yusuf Website  
+Creative branding with smooth navigation and good customization features.
+
+### ✦ Etsy Website  
+Highly polished marketplace experience with excellent navigation, speed, and customer flow.
+
+### ✦ Redbubble Website  
+Well-structured platform offering strong branding, customization, and product organization.
+
+### ✦ Society6 Website  
+Premium visual experience with efficient product display and easy browsing.
 
 ---
 
-# Website Analysis Table
+# 📊 Key Observations
 
-| Website | Design | Navigation | Product Display | Pricing | Speed | Checkout | Customization | USP |
-|---|---|---|---|---|---|---|---|---|
-| EyeXcite | Good | Moderate | Good | Moderate | Moderate | Moderate | Good | Good |
-| Calligaffair | Good | Moderate | Good | Moderate | Moderate | Moderate | Good | Good |
-| Khushkhati | Moderate | Moderate | Moderate | Moderate | Moderate | Moderate | Moderate | Good |
-| Rooh Calligraphy | Good | Good | Good | Moderate | Good | Good | Good | Good |
-| Zain Art | Good | Good | Good | Good | Good | Good | Moderate | Good |
-| Ozee Art | Good | Good | Good | Good | Good | Good | Moderate | Good |
-| Art by Yusuf | Good | Good | Good | Moderate | Good | Good | Good | Good |
-| Etsy | Good | Good | Good | Good | Good | Good | Good | Good |
-| Redbubble | Good | Good | Good | Good | Good | Good | Good | Good |
-| Society6 | Good | Good | Good | Good | Good | Good | Moderate | Good |
+- Most websites focus heavily on visual branding and product presentation.
+- Customization features significantly improve user engagement.
+- Pricing clarity and navigation still have room for improvement on some websites.
+- Etsy and Redbubble provide the most refined and user-friendly experience overall.
 
 ---
 
-# Key Observations
-- Most websites have strong product display and branding.
-- Customization features improve user experience.
-- Navigation and pricing clarity can still improve on some websites.
-- Etsy and Redbubble have the most polished overall experience.
+# ✅ Status
+
+Stage 1 website analysis completed successfully with structured observations, comparative evaluation, and documented findings.
 
 ---
 
-# Status
-Stage 1 website analysis completed successfully with structured ratings, comments, and observations.![alt](url)
+# 🔗 Reference Link
+
+### Google Sheet:
+👉 [Website Analysis Document](https://docs.google.com/spreadsheets/d/1zYPUpUhGWdhaAE6NjnKI76i9jRpZHpCXbGP_6gLjeik/edit?usp=sharing)
