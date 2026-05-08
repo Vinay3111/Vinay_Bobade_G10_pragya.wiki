@@ -1,5 +1,12 @@
 # Recent Activity
 
+## 08-05-2026 | 10:40 AM
+
+### Activity: Finalising Website Analysis Criteria  
+**Details:** Reviewed and finalized AI-generated criteria for analysing competitor websites based on design, navigation, product presentation, performance, and customer engagement features.
+
+---
+
 ## 08-05-2026 | 10:00 AM
 
 ### Activity: Login  
