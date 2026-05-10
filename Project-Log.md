@@ -1,4 +1,17 @@
 # Recent Activity
+
+## Leave Information
+
+- Leave Duration: 10 May 2026 to 17 May 2026
+
+- Reason: Visiting native place
+
+- Resume Date: 18 May 2026
+
+## Status
+
+Will continue internship work and activities from 18 May 2026.
+
 ## 09-05-2026 | 3:50 PM
 
 ### Activity: Detailed Analysis – Website 3  
