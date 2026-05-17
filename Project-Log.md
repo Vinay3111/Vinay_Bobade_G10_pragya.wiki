@@ -1,12 +1,22 @@
-# Recent Activity
+# Recent Activity.
+
+# Vinay’s Log
+
+## 17-05-2026 | 1:40 PM
+
+### Activity: Login  
+**Details:** Logged in and started internship work for the day.
+
+### Status
+Work in progress.
 
 ## Leave Information
 
-- Leave Duration: 10 May 2026 to 17 May 2026
+- Leave Duration: 10 May 2026 to 16 May 2026
 
 - Reason: Visiting native place
 
-- Resume Date: 18 May 2026
+- Resume Date: 17 May 2026
 
 ## Status
 
