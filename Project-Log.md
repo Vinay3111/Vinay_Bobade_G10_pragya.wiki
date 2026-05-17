@@ -1,12 +1,12 @@
 # Recent Activity.
 
-## 17-05-2026 | 5:30 PM – 5:50 PM
+## 17-05-2026 | 5:30 PM
 
-### Activity: Short Break  
-**Details:** Took a short break after completing detailed website analysis and documentation work before continuing further internship tasks.
+### Activity: Break  
+**Details:** Went for a short break after completing detailed analysis and documentation work.
 
 ### Status
-Break completed.
+On Break
 
 ## 17-05-2026 | 5:00 PM
 
