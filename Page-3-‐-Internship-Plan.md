@@ -1,12 +1,12 @@
-| Phase | Description | Status |
+| Day | Tasks Performed | Status |
 |---|---|---|
-| Understanding & Planning | Review internship objectives, refine tasks using AI, and structure workflow planning | Completed |
-| Website Research | Explore and shortlist 10 artistic e-commerce websites for analysis | Completed |
-| Initial Criteria Development | Create evaluation criteria such as UI, usability, pricing, and user experience | Completed |
-| Initial Website Analysis | Analyze shortlisted websites and record observations in Excel sheets | Completed |
-| AI-Based Research | Use AI tools to generate additional research and comparison criteria | Completed |
-| Criteria Finalization | Select the most relevant criteria and justify their importance | Completed |
-| Advanced Comparative Analysis | Re-evaluate websites using finalized criteria and update findings | Pending |
-| Documentation & Formatting | Organize data, clean Excel sheets, and prepare structured documentation | Pending |
-| AI Modelling & Learning | Learn AI-based workflow practices and understand personal AI website development | Pending |
-| Final Submission | Complete all pending tasks and upload finalized internship work | Pending |
+| 1 | Reviewed internship objectives and requirements, refined tasks using AI tools, and planned the overall workflow structure for the internship | Completed |
+| 2 | Researched and shortlisted 10 artistic e-commerce websites for detailed comparison and analysis | Completed |
+| 3 | Developed evaluation criteria such as UI, usability, pricing, and user experience, and defined analysis parameters | Completed |
+| 4 | Analyzed the first 5 websites, recorded observations, and updated the Excel analysis sheet with findings | Completed |
+| 5 | Analyzed the remaining 5 websites and completed the first version of the comparative Excel sheet | Completed |
+| 6 | Used AI tools to generate additional evaluation criteria, finalized 5 key criteria, created detailed analysis pages for each website, prepared the project report, and completed the internship essay documentation | Completed |
+| 7 | Prepare Canva presentation summarizing internship workflow, website analysis, and research findings | Pending |
+| 8 | Create internship explanation videos in English and another language | Pending |
+| 9 | Present the complete project and research findings during the meeting with sir and fellow interns | Pending |
+| 10 | Review all documentation, finalize pending tasks, and upload complete internship work for submission | Pending |
