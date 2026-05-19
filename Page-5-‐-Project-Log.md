@@ -1,5 +1,13 @@
 # Recent Activity.
 
+## 19-05-2026 | 02:25 PM
+
+### Activity: Canva Presentation Preparation  
+**Details:** Started creating the Canva presentation for the internship project including introduction, workflow, website analysis, research findings, and final outcomes.
+
+### Status
+Work in Progress
+
 ## 19-05-2026 | 1:40 PM
 
 ### Activity: Lunch Break Over  
