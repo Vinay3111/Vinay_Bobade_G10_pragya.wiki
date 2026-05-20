@@ -1,5 +1,13 @@
 # Recent Activity.
 
+## 19-05-2026 | 12:00 PM
+
+### Activity: Canva Presentation Completion  
+**Details:** Completed designing and organizing the Canva presentation based on the website analysis project, including report summary, comparative observations, and presentation formatting.
+
+### Status
+Canva presentation completed successfully.
+
 ## 19-05-2026 | 11:00 AM
 
 ### Activity: Internship Log In  
