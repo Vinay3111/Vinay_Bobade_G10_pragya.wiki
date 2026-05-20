@@ -1,5 +1,13 @@
 # Recent Activity.
 
+## 19-05-2026 | 2:30 PM
+
+### Activity: Video and Voiceover Work  
+**Details:** Started working on the internship presentation video and voiceover preparation, including script alignment, presentation timing, and audio planning.
+
+### Status
+Video and voiceover work in progress.
+
 ## 19-05-2026 | 2:20 PM
 
 ### Activity: Lunch Break Over  
