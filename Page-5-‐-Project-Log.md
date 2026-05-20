@@ -1,5 +1,13 @@
 # Recent Activity.
 
+## 19-05-2026 | 3:00 PM
+
+### Activity: Internship Sign Off  
+**Details:** Completed the day’s internship tasks including report preparation, Canva presentation work, and video & voiceover planning. Signed off after documenting the progress updates.
+
+### Status
+Successfully signed off for the day.
+
 ## 19-05-2026 | 2:30 PM
 
 ### Activity: Video and Voiceover Work  
