@@ -1,5 +1,13 @@
 # Recent Activity.
 
+## 19-05-2026 | 5:45 PM
+
+### Activity: PPT and Presentation Video Work  
+**Details:** Continued working on the internship presentation PowerPoint and presentation video, including slide refinement, visual arrangement, voiceover synchronization, and presentation flow improvements.
+
+### Status
+PPT and presentation video work in progress.
+
 ## 19-05-2026 | 5:20 PM
 
 ### Activity: Internship Log In  
