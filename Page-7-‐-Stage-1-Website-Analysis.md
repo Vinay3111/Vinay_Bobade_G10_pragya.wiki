@@ -31,8 +31,8 @@ Balanced and polished website with smooth navigation and strong customization su
 ### ✦ Zain Art Website  
 Professional design, fast performance, and an efficient checkout experience.
 
-### ✦ Ozee Art Website  
-Modern interface with strong product showcasing and good overall usability.
+### ✦ Artfinder Website  
+Professional marketplace structure with strong artwork presentation, smooth browsing experience, and organized product categorization.
 
 ### ✦ Art by Yusuf Website  
 Creative branding with smooth navigation and good customization features.
