@@ -12,7 +12,7 @@
 
 ### 🎨 Art + Calligraphy Websites  
 - **Zain Art** – https://www.zainart.com/  
-- **Ozee Art** – https://ozeeart.com/  
+- **Artfinder** – https://www.artfinder.com/  
 - **Art by Yusuf** – https://artbyusuf.in/  
 
 ---
