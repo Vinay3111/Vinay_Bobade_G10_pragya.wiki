@@ -1,16 +1,16 @@
-# Ozee Art – Detailed Website Analysis
+# Artfinder – Detailed Website Analysis
 
 ## Overview
-Ozee Art was analysed based on design quality, navigation structure, product presentation, website performance, and customization features. The analysis focuses on understanding how effectively the website creates a professional and engaging user experience.
+Artfinder was analysed based on design quality, navigation structure, product presentation, website performance, and customization features. The analysis focuses on understanding how effectively the website creates a professional and engaging user experience.
 
 ---
 
 # 1. Design & Visual Appeal
 
-The design and visual appeal of Ozee Art play an important role in improving the overall user experience and supporting the brand identity.
+The design and visual appeal of Artfinder play an important role in improving the overall user experience and supporting the brand identity.
 
 ### Key Observations
-- Website layout supports the overall artistic branding
+- Website layout supports overall artistic branding
 - Color combinations improve visual balance and readability
 - Modern presentation style creates a strong first impression
 - Font usage matches the creative nature of the platform
@@ -29,7 +29,7 @@ A clean and visually attractive interface helps improve customer trust, engageme
 
 # 2. Navigation & User Experience
 
-The navigation structure of Ozee Art helps users browse products and website sections efficiently.
+The navigation structure of Artfinder helps users browse products and website sections efficiently.
 
 ### Key Observations
 - Navigation menu helps users access products quickly
@@ -51,7 +51,7 @@ Simple navigation improves usability and helps users interact with the platform 
 
 # 3. Product Display & Content
 
-Product display and content presentation are important strengths of the Ozee Art website.
+Product display and content presentation are important strengths of the Artfinder website.
 
 ### Key Observations
 - Products are displayed with quality images
@@ -95,7 +95,7 @@ Faster and smoother browsing improves customer satisfaction and overall website 
 
 # 5. Customization & Brand Identity
 
-Customization and brand identity are among the strongest areas of the Ozee Art website.
+Customization and brand identity are among the strongest areas of the Artfinder website.
 
 ### Key Observations
 - Customization features improve user engagement
@@ -117,4 +117,4 @@ Strong customization and branding improve customer connection and create a more 
 
 # Final Conclusion
 
-Ozee Art demonstrates strong performance across all major website analysis criteria. The platform successfully combines artistic branding, organized navigation, quality product presentation, stable performance, and creative customization features to provide a professional and engaging user experience.
+Artfinder demonstrates strong performance across all major website analysis criteria. The platform successfully combines artistic branding, organized navigation, quality product presentation, stable performance, and creative customization features to provide a professional and engaging user experience.
