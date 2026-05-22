@@ -34,7 +34,7 @@ The websites were analysed using the following five criteria:
 - Khushkhati
 - Rooh Calligraphy
 - Zain Art
-- Ozee Art
+- Artfinder
 - Art by Yusuf
 - Etsy
 - Redbubble
@@ -75,7 +75,7 @@ Customization and personalization options helped brands create stronger engageme
 | Khushkhati | Traditional artistic focus | Modern design updates |
 | Rooh Calligraphy | Premium presentation | Pricing clarity |
 | Zain Art | Artwork presentation | Customization depth |
-| Ozee Art | Clean interface | Personalization features |
+| Artfinder | Professional marketplace structure | Artist personalization |
 | Art by Yusuf | Artistic branding | Detailed pricing |
 | Etsy | Excellent user experience | Seller competition |
 | Redbubble | Strong customization | Large product volume |
