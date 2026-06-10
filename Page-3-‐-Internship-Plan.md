@@ -7,4 +7,4 @@
 | 5 | Analyzed the remaining 5 websites and completed the initial comparative Excel sheet | Completed |
 | 6 | Used AI tools to generate additional research criteria, finalized key evaluation parameters, and created detailed analysis pages for each website | Completed |
 | 7 | Prepared the internship essay and completed the structured project report documentation | Completed |
-| 8 | Create Canva presentation, prepare internship explanation videos in English and another language, and present the project findings during the meeting with sir and fellow interns | Pending |
+| 8 | Create Canva presentation, prepare internship explanation videos in English and another language, and present the project findings during the meeting with sir and fellow interns | Completed |
